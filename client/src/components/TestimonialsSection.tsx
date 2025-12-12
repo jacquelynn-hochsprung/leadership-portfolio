@@ -43,13 +43,10 @@ export default function TestimonialsSection() {
           loop
           muted
           playsInline
-          className="absolute inset-0 w-full h-full object-cover opacity-30 mix-blend-multiply"
+          className="absolute inset-0 w-full h-full object-cover"
         >
-          <source src="/video-31.mp4" type="video/mp4" />
+          <source src="/video-33.mp4" type="video/mp4" />
         </video>
-        
-        {/* Gradient Overlay for Readability */}
-        <div className="absolute inset-0 bg-gradient-to-b from-white/95 via-white/80 to-white/95 backdrop-blur-[1px] z-10"></div>
       </div>
       
       <div className="container relative z-10">

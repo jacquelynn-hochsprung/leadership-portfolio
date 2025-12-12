@@ -101,7 +101,7 @@ export default function CommunitySection() {
                 playsInline
                 className="w-full h-full object-cover opacity-90"
               >
-                <source src="/video-bg-cop-2.mp4" type="video/mp4" />
+                <source src="/video-32.mp4" type="video/mp4" />
               </video>
               
               {/* Overlay Label */}
