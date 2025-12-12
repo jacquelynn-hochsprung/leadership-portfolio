@@ -50,7 +50,7 @@ export default function CommunitySection() {
           playsInline
           className="absolute inset-0 w-full h-full object-cover opacity-30 mix-blend-overlay"
         >
-          <source src="/video-bg-cop.mp4" type="video/mp4" />
+          <source src="/video-bg-cop-clean.mp4" type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-gradient-to-br from-[#1a237e]/90 via-[#3949ab]/80 to-[#7986cb]/90 mix-blend-multiply" />
       </div>
@@ -101,7 +101,7 @@ export default function CommunitySection() {
                 playsInline
                 className="w-full h-full object-cover opacity-90"
               >
-                <source src="/video-32.mp4" type="video/mp4" />
+                <source src="/video-stool.mp4" type="video/mp4" />
               </video>
               
               {/* Overlay Label */}

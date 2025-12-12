@@ -32,10 +32,7 @@ export default function TestimonialsSection() {
       {/* Background - Video with Image Fallback */}
       <div className="absolute inset-0 z-0">
         {/* Image Fallback / Overlay */}
-        <div 
-          className="absolute inset-0 w-full h-full bg-cover bg-center opacity-30 z-0"
-          style={{ backgroundImage: 'url(/ink-drop.png)' }}
-        />
+        {/* Overlay removed for full vibrancy */}
         
         {/* Video Layer */}
         <video
@@ -45,7 +42,7 @@ export default function TestimonialsSection() {
           playsInline
           className="absolute inset-0 w-full h-full object-cover"
         >
-          <source src="/video-33.mp4" type="video/mp4" />
+          <source src="/video-28.mp4" type="video/mp4" />
         </video>
       </div>
       
