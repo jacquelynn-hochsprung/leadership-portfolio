@@ -174,7 +174,7 @@ export default function HeroSection() {
                 <motion.div 
                   animate={{ y: [0, -10, 0] }}
                   transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                  className="absolute -left-4 sm:-left-8 top-[15%] bg-white p-3 sm:p-4 rounded-xl shadow-xl border border-border/50 max-w-[130px] sm:max-w-[180px] z-20"
+                  className="absolute -left-8 sm:-left-12 top-[15%] bg-white p-3 sm:p-4 rounded-xl shadow-xl border border-border/50 max-w-[130px] sm:max-w-[180px] z-20"
                 >
                   <div className="flex items-center gap-2 sm:gap-3 mb-1 sm:mb-2">
                     <div className="p-1.5 sm:p-2 bg-blue-100 rounded-lg text-primary">
@@ -188,7 +188,7 @@ export default function HeroSection() {
                 <motion.div 
                   animate={{ y: [0, 10, 0] }}
                   transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-                  className="absolute -right-4 sm:-right-8 bottom-[15%] bg-white p-3 sm:p-4 rounded-xl shadow-xl border border-border/50 max-w-[130px] sm:max-w-[180px] z-20"
+                  className="absolute -right-8 sm:-right-12 bottom-[15%] bg-white p-3 sm:p-4 rounded-xl shadow-xl border border-border/50 max-w-[130px] sm:max-w-[180px] z-20"
                 >
                   <div className="flex items-center gap-2 sm:gap-3 mb-1 sm:mb-2">
                     <div className="p-1.5 sm:p-2 bg-teal-100 rounded-lg text-teal-600">
