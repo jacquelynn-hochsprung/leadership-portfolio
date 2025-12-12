@@ -1,0 +1,158 @@
+import { useState } from 'react';
+import { motion } from 'framer-motion';
+import { Card, CardContent } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
+import { 
+  Lightbulb, 
+  TrendingUp, 
+  GitBranch, 
+  Users, 
+  Download,
+  ChevronRight,
+  ArrowRight
+} from 'lucide-react';
+
+const frameworks = [
+  {
+    id: 'design',
+    title: 'Design',
+    icon: Lightbulb,
+    color: 'text-yellow-400',
+    bg: 'bg-yellow-400/10',
+    description: 'Human-centered innovation championing user-centered design thinking. Prioritizing real-world challenges to achieve 70+ NPS scores and 92% adoption rates.'
+  },
+  {
+    id: 'product',
+    title: 'Product',
+    icon: TrendingUp,
+    color: 'text-blue-400',
+    bg: 'bg-blue-400/10',
+    description: 'Strategic product vision translating ambitious innovation into practical roadmaps. Driving $32M+ in business impact with 188% peak ROI.'
+  },
+  {
+    id: 'dev',
+    title: 'Development',
+    icon: GitBranch,
+    color: 'text-green-400',
+    bg: 'bg-green-400/10',
+    description: 'Cross-functional orchestration bringing engineering, design, and business teams together. Balancing empathy with precision across diverse ecosystems.'
+  }
+];
+
+export default function CommunitySection() {
+  const [activeTab, setActiveTab] = useState(0);
+
+  return (
+    <section className="py-24 relative overflow-hidden bg-[#0F172A] text-white">
+      {/* Dynamic Background Gradient - "Alive" feel */}
+      <div className="absolute inset-0 bg-gradient-to-br from-[#0F172A] via-[#1E293B] to-[#0F172A]" />
+      <div className="absolute inset-0 opacity-30 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-teal-900 via-transparent to-transparent" />
+      
+      <div className="container relative z-10">
+        <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
+          
+          {/* Left: Content */}
+          <div className="space-y-8">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 border border-teal-500/20 text-teal-400 text-sm font-medium">
+              <Users className="h-4 w-4" />
+              Founded 2025
+            </div>
+            
+            <h2 className="text-4xl md:text-5xl font-bold leading-tight">
+              Digital Product Innovation <br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-blue-500">
+                Community of Practice
+              </span>
+            </h2>
+            
+            <p className="text-lg text-slate-300 leading-relaxed">
+              Enterprise-wide community driving AI-ready ways of working, developer-first culture, and measurable efficiency gains through visionary thinking and pragmatic execution.
+            </p>
+
+            <div className="grid grid-cols-3 gap-4 pt-4">
+              {[
+                { label: 'Faster Integrations', value: '75%' },
+                { label: 'Operational Efficiency', value: '25%' },
+                { label: 'Portfolio Alignment', value: '100%' }
+              ].map((stat, i) => (
+                <div key={i} className="p-4 rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                  <div className="text-3xl font-bold text-teal-400 mb-1">{stat.value}</div>
+                  <div className="text-xs text-slate-400">{stat.label}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Right: Video/Visual */}
+          <div className="relative aspect-square max-w-md mx-auto lg:ml-auto">
+            <div className="absolute inset-0 bg-gradient-to-tr from-teal-500/20 to-blue-500/20 rounded-full blur-3xl" />
+            <div className="relative h-full w-full rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-black/50 backdrop-blur-sm">
+              <video
+                autoPlay
+                loop
+                muted
+                playsInline
+                className="w-full h-full object-cover opacity-90"
+              >
+                <source src="/three-legged-stool-new.mp4" type="video/mp4" />
+              </video>
+              
+              {/* Overlay Label */}
+              <div className="absolute bottom-6 left-6 right-6 p-4 bg-black/60 backdrop-blur-md rounded-xl border border-white/10">
+                <div className="text-sm font-medium text-slate-300 mb-1">The Framework</div>
+                <div className="text-lg font-bold text-white">Three-Legged Stool Model</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Interactive Framework Tabs */}
+        <div className="grid md:grid-cols-3 gap-6 mb-20">
+          {frameworks.map((item, idx) => (
+            <motion.div
+              key={item.id}
+              whileHover={{ y: -5 }}
+              className={`p-6 rounded-xl border transition-all cursor-pointer ${
+                activeTab === idx 
+                  ? 'bg-white/10 border-teal-500/50 shadow-[0_0_30px_rgba(20,184,166,0.1)]' 
+                  : 'bg-white/5 border-white/10 hover:bg-white/10'
+              }`}
+              onClick={() => setActiveTab(idx)}
+            >
+              <div className={`w-12 h-12 rounded-lg flex items-center justify-center mb-4 ${item.bg} ${item.color}`}>
+                <item.icon className="h-6 w-6" />
+              </div>
+              <h3 className="text-xl font-bold mb-3 text-white">{item.title}</h3>
+              <p className="text-slate-400 text-sm leading-relaxed">
+                {item.description}
+              </p>
+            </motion.div>
+          ))}
+        </div>
+
+        {/* Resources / Downloads */}
+        <div className="bg-gradient-to-r from-slate-800 to-slate-900 rounded-2xl p-8 md:p-12 border border-white/10">
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+            <div>
+              <h3 className="text-2xl font-bold mb-2 text-white">Change Leadership Resources</h3>
+              <p className="text-slate-400 max-w-xl">
+                Tools and guides developed to support the Digital Transformation Office reorganization and maintain innovation velocity.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-4">
+              <Button variant="outline" className="bg-transparent border-white/20 text-white hover:bg-white/10 hover:text-white">
+                <Download className="mr-2 h-4 w-4" />
+                Interview Guide
+              </Button>
+              <Button className="bg-teal-600 hover:bg-teal-700 text-white border-none">
+                <Download className="mr-2 h-4 w-4" />
+                Implementation Plan
+              </Button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  );
+}
