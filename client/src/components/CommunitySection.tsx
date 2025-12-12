@@ -1,15 +1,12 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { 
   Lightbulb, 
   TrendingUp, 
   GitBranch, 
   Users, 
-  Download,
-  ChevronRight,
-  ArrowRight
+  Download
 } from 'lucide-react';
 
 const frameworks = [
@@ -43,10 +40,20 @@ export default function CommunitySection() {
   const [activeTab, setActiveTab] = useState(0);
 
   return (
-    <section className="py-24 relative overflow-hidden bg-[#0F172A] text-white">
-      {/* Dynamic Background Gradient - "Alive" feel */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#0F172A] via-[#1E293B] to-[#0F172A]" />
-      <div className="absolute inset-0 opacity-30 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-teal-900 via-transparent to-transparent" />
+    <section className="py-24 relative overflow-hidden bg-gradient-to-br from-[#1a237e] via-[#3949ab] to-[#7986cb] text-white">
+      {/* Background Elements */}
+      <div className="absolute inset-0 overflow-hidden">
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute inset-0 w-full h-full object-cover opacity-30 mix-blend-overlay"
+        >
+          <source src="/video-bg-cop.mp4" type="video/mp4" />
+        </video>
+        <div className="absolute inset-0 bg-gradient-to-br from-[#1a237e]/90 via-[#3949ab]/80 to-[#7986cb]/90 mix-blend-multiply" />
+      </div>
       
       <div className="container relative z-10">
         <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
@@ -94,7 +101,7 @@ export default function CommunitySection() {
                 playsInline
                 className="w-full h-full object-cover opacity-90"
               >
-                <source src="/three-legged-stool-new.mp4" type="video/mp4" />
+                <source src="/video-bg-cop-2.mp4" type="video/mp4" />
               </video>
               
               {/* Overlay Label */}
