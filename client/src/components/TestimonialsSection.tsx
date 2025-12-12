@@ -29,18 +29,27 @@ export default function TestimonialsSection() {
 
   return (
     <section className="py-24 relative overflow-hidden">
-      {/* Video Background */}
+      {/* Background - Video with Image Fallback */}
       <div className="absolute inset-0 z-0">
+        {/* Image Fallback / Overlay */}
+        <div 
+          className="absolute inset-0 w-full h-full bg-cover bg-center opacity-30 z-0"
+          style={{ backgroundImage: 'url(/ink-drop.png)' }}
+        />
+        
+        {/* Video Layer */}
         <video
           autoPlay
           loop
           muted
           playsInline
-          className="absolute inset-0 w-full h-full object-cover opacity-20"
+          className="absolute inset-0 w-full h-full object-cover opacity-30 mix-blend-multiply"
         >
           <source src="/video-31.mp4" type="video/mp4" />
         </video>
-        <div className="absolute inset-0 bg-white/90 backdrop-blur-[2px]"></div>
+        
+        {/* Gradient Overlay for Readability */}
+        <div className="absolute inset-0 bg-gradient-to-b from-white/95 via-white/80 to-white/95 backdrop-blur-[1px] z-10"></div>
       </div>
       
       <div className="container relative z-10">
