@@ -157,7 +157,7 @@ export default function HeroSection() {
               transition={{ duration: 0.8, ease: "easeOut" }}
               className="relative z-10"
             >
-              <div className="relative w-[280px] h-[280px] sm:w-[350px] sm:h-[350px] md:w-[500px] md:h-[500px]">
+              <div className="relative w-[300px] h-[300px] sm:w-[380px] sm:h-[380px] md:w-[500px] md:h-[500px]">
                 {/* Decorative Circle behind */}
                 <div className="absolute inset-0 bg-gradient-to-tr from-blue-100 to-teal-50 rounded-full transform -rotate-6 scale-105" />
                 
@@ -174,7 +174,7 @@ export default function HeroSection() {
                 <motion.div 
                   animate={{ y: [0, -10, 0] }}
                   transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                  className="absolute -left-2 sm:-left-4 top-[20%] bg-white p-3 sm:p-4 rounded-xl shadow-xl border border-border/50 max-w-[140px] sm:max-w-[180px] z-20"
+                  className="absolute -left-4 sm:-left-8 top-[15%] bg-white p-3 sm:p-4 rounded-xl shadow-xl border border-border/50 max-w-[130px] sm:max-w-[180px] z-20"
                 >
                   <div className="flex items-center gap-2 sm:gap-3 mb-1 sm:mb-2">
                     <div className="p-1.5 sm:p-2 bg-blue-100 rounded-lg text-primary">
@@ -188,7 +188,7 @@ export default function HeroSection() {
                 <motion.div 
                   animate={{ y: [0, 10, 0] }}
                   transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-                  className="absolute -right-2 sm:-right-4 bottom-[20%] bg-white p-3 sm:p-4 rounded-xl shadow-xl border border-border/50 max-w-[140px] sm:max-w-[180px] z-20"
+                  className="absolute -right-4 sm:-right-8 bottom-[15%] bg-white p-3 sm:p-4 rounded-xl shadow-xl border border-border/50 max-w-[130px] sm:max-w-[180px] z-20"
                 >
                   <div className="flex items-center gap-2 sm:gap-3 mb-1 sm:mb-2">
                     <div className="p-1.5 sm:p-2 bg-teal-100 rounded-lg text-teal-600">
