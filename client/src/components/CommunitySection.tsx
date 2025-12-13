@@ -65,7 +65,7 @@ export default function CommunitySection() {
               Founded 2025
             </div>
             
-            <h2 className="text-4xl md:text-5xl font-bold leading-tight">
+            <h2 className="text-4xl md:text-5xl font-bold leading-tight font-serif">
               Digital Product Innovation <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-blue-500">
                 Community of Practice
@@ -125,7 +125,7 @@ export default function CommunitySection() {
               <div className={`w-12 h-12 rounded-lg flex items-center justify-center mb-4 ${item.bg} ${item.color}`}>
                 <item.icon className="h-6 w-6" />
               </div>
-              <h3 className="text-xl font-bold mb-3 text-white">{item.title}</h3>
+              <h3 className="text-xl font-bold mb-3 text-white font-serif">{item.title}</h3>
               <p className="text-slate-400 text-sm leading-relaxed">
                 {item.description}
               </p>
@@ -137,7 +137,7 @@ export default function CommunitySection() {
         <div className="bg-gradient-to-r from-slate-800 to-slate-900 rounded-2xl p-8 md:p-12 border border-white/10">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
             <div>
-              <h3 className="text-2xl font-bold mb-2 text-white">Change Leadership Resources</h3>
+              <h3 className="text-2xl font-bold mb-2 text-white font-serif">Change Leadership Resources</h3>
               <p className="text-slate-400 max-w-xl">
                 Tools and guides developed to support the Digital Transformation Office reorganization and maintain innovation velocity.
               </p>

@@ -49,7 +49,7 @@ export default function TestimonialsSection() {
       <div className="container relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <Badge className="mb-4 bg-blue-100 text-primary hover:bg-blue-200 border-none">Endorsements</Badge>
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight font-serif">
             Trusted by Industry Leaders
           </h2>
           <p className="text-xl text-muted-foreground">
@@ -106,7 +106,7 @@ export default function TestimonialsSection() {
                           <Quote className="h-6 w-6 md:h-8 md:w-8 text-primary" />
                         </div>
                         <div>
-                          <h3 className="text-lg md:text-xl font-bold text-foreground">{testimonials[currentIndex].name}</h3>
+                          <h3 className="text-lg md:text-xl font-bold text-foreground font-serif">{testimonials[currentIndex].name}</h3>
                           <p className="text-primary font-medium text-sm md:text-base">{testimonials[currentIndex].role}</p>
                           <p className="text-xs md:text-sm text-muted-foreground">{testimonials[currentIndex].company}</p>
                         </div>
@@ -121,7 +121,7 @@ export default function TestimonialsSection() {
 
                       {/* Right: Quote */}
                       <div className="relative w-full">
-                        <div className="text-lg md:text-2xl lg:text-3xl leading-relaxed font-medium text-foreground/90 italic text-center md:text-left">
+                        <div className="text-lg md:text-2xl lg:text-3xl leading-relaxed font-medium text-foreground/90 italic text-center md:text-left font-serif">
                           "{testimonials[currentIndex].quote}"
                         </div>
                         <div className="flex gap-1 mt-6 justify-center md:justify-start">
