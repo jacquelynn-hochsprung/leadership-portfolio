@@ -50,7 +50,7 @@ export default function TestimonialsSection() {
         <div className="text-center max-w-3xl mx-auto mb-16">
           <Badge className="mb-4 bg-blue-100 text-primary hover:bg-blue-200 border-none">Endorsements</Badge>
           <h2 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight font-serif">
-            Trusted by Industry Leaders
+            Trusted by Industry Leadership & Colleagues
           </h2>
           <p className="text-xl text-muted-foreground">
             Recognition from executives, peers, and teams across Mayo Clinic and Microsoft.
