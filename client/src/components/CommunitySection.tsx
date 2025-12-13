@@ -101,8 +101,8 @@ export default function CommunitySection() {
               />
               
               {/* Overlay Label */}
-              <div className="absolute bottom-6 left-6 right-6 p-4 bg-black/60 backdrop-blur-md rounded-xl border border-white/10">
-                <div className="text-sm font-medium text-slate-300 mb-1">The Framework</div>
+              <div className="absolute bottom-6 left-6 right-6 p-4 bg-black/30 backdrop-blur-md rounded-xl border border-white/10">
+                <div className="text-sm font-medium text-slate-200 mb-1">The Framework</div>
                 <div className="text-lg font-bold text-white">Three-Legged Stool Model</div>
               </div>
             </div>
