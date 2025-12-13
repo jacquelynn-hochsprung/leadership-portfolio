@@ -94,15 +94,11 @@ export default function CommunitySection() {
           <div className="relative aspect-square max-w-md mx-auto lg:ml-auto">
             <div className="absolute inset-0 bg-gradient-to-tr from-teal-500/20 to-blue-500/20 rounded-full blur-3xl" />
             <div className="relative h-full w-full rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-black/50 backdrop-blur-sm">
-              <video
-                autoPlay
-                loop
-                muted
-                playsInline
+              <img
+                src="/three-legged-stool.png"
+                alt="Three-Legged Stool Model"
                 className="w-full h-full object-cover opacity-90"
-              >
-                <source src="/video-stool.mp4" type="video/mp4" />
-              </video>
+              />
               
               {/* Overlay Label */}
               <div className="absolute bottom-6 left-6 right-6 p-4 bg-black/60 backdrop-blur-md rounded-xl border border-white/10">
