@@ -95,7 +95,7 @@ export default function CommunitySection() {
             <div className="absolute inset-0 bg-gradient-to-tr from-teal-500/20 to-blue-500/20 rounded-full blur-3xl" />
             <div className="relative h-full w-full rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-black/50 backdrop-blur-sm">
               <img
-                src="/three-legged-stool.png"
+                src="/three-legged-stool-v2.png"
                 alt="Three-Legged Stool Model"
                 className="w-full h-full object-cover opacity-90"
               />
