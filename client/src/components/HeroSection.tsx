@@ -120,11 +120,11 @@ export default function HeroSection() {
               transition={{ duration: 0.6, delay: 0.6 }}
               className="flex flex-wrap gap-4"
             >
-              <Button size="lg" className="h-14 px-8 text-lg font-semibold shadow-lg shadow-primary/20 hover:shadow-primary/30 transition-all">
+              <Button size="lg" className="h-14 px-8 text-lg font-semibold shadow-lg shadow-primary/20 hover:shadow-primary/30 transition-all font-serif">
                 View Portfolio
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
-              <Button size="lg" variant="outline" className="h-14 px-8 text-lg font-semibold border-2 hover:bg-secondary/50">
+              <Button size="lg" variant="outline" className="h-14 px-8 text-lg font-semibold border-2 hover:bg-secondary/50 font-serif">
                 Download Resume
                 <Download className="ml-2 h-5 w-5" />
               </Button>
