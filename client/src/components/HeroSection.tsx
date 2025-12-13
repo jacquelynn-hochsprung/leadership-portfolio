@@ -120,7 +120,7 @@ export default function HeroSection() {
               transition={{ duration: 0.6, delay: 0.6 }}
               className="flex flex-wrap gap-4"
             >
-              <Button size="lg" className="h-14 px-8 text-lg font-semibold shadow-lg shadow-primary/20 hover:shadow-primary/30 transition-all font-serif">
+              <Button size="lg" className="h-14 px-8 text-lg font-semibold shadow-lg shadow-primary/20 hover:shadow-primary/30 transition-all font-serif" onClick={() => window.location.href = 'https://jacquelynnhochsprungprofile.manus.space'}>
                 View Portfolio
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
