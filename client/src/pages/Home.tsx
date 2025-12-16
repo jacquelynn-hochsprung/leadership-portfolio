@@ -10,10 +10,9 @@ export default function Home() {
     <div className="min-h-screen flex flex-col bg-background font-sans selection:bg-primary/20 selection:text-primary">
       <main className="flex-grow">
         <HeroSection />
-        <CompetenciesSection />
-        
-        <TestimonialsSection />
         <CommunitySection />
+        <CompetenciesSection />
+        <TestimonialsSection />
       </main>
       <Footer />
     </div>
