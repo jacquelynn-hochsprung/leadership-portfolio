@@ -26,10 +26,10 @@ export default function Home() {
           <div className="relative z-10">
             <div id="hero"><HeroSection /></div>
             <div id="community"><CommunitySection /></div>
-            <div id="competencies"><CompetenciesSection /></div>
           </div>
         </div>
 
+        <div id="competencies"><CompetenciesSection /></div>
         <div id="testimonials"><TestimonialsSection /></div>
       </main>
       <Footer />

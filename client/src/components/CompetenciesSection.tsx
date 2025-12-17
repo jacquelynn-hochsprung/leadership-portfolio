@@ -95,13 +95,26 @@ const competencies = [
 
 export default function CompetenciesSection() {
   return (
-    <section className="py-24 bg-transparent relative overflow-hidden">
+    <section className="py-24 relative overflow-hidden">
+      {/* Video Background */}
+      <div className="absolute inset-0 z-0">
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="w-full h-full object-cover"
+        >
+          <source src="/purple-gold.mp4" type="video/mp4" />
+        </video>
+      </div>
+
       <div className="container relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 font-serif text-foreground">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 font-serif text-white drop-shadow-md">
             Core Competencies
           </h2>
-          <p className="text-xl text-muted-foreground">
+          <p className="text-xl text-white/90 drop-shadow-sm font-medium">
             A comprehensive skillset bridging technical expertise, strategic vision, and human-centered leadership.
           </p>
         </div>
