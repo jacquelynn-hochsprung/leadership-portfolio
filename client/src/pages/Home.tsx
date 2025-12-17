@@ -14,12 +14,12 @@ export default function Home() {
           {/* Unified Background Image */}
           <div className="absolute inset-0 z-0">
             <img 
-              src="/hero-wave-bg.jpg" 
-              alt="Abstract Wave Background" 
-              className="w-full h-full object-cover object-top"
+              src="/hero-texture-bg.jpg" 
+              alt="Textured Blue Background" 
+              className="w-full h-full object-cover object-center"
             />
             {/* Overlay to ensure text readability if needed */}
-            <div className="absolute inset-0 bg-white/40 backdrop-blur-[2px]"></div>
+            <div className="absolute inset-0 bg-white/10 backdrop-blur-[1px]"></div>
           </div>
 
           {/* Content Sections with transparent backgrounds */}

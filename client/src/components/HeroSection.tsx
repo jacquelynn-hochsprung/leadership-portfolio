@@ -39,7 +39,7 @@ const AnimatedCounter = ({ value, suffix = "", duration = 2 }: { value: string, 
 
 export default function HeroSection() {
   return (
-    <section className="relative min-h-screen bg-transparent text-foreground overflow-hidden pt-24 md:pt-32 pb-8 md:pb-12">
+    <section className="relative min-h-screen bg-transparent text-white overflow-hidden pt-24 md:pt-32 pb-8 md:pb-12">
 
       <div className="container relative z-10">
         <div className="grid lg:grid-cols-[1fr_1.2fr] gap-12 lg:gap-20 items-center">
@@ -64,13 +64,13 @@ export default function HeroSection() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-black tracking-tight leading-[1.1] mb-6 font-serif">
+              <h1 className="text-5xl md:text-6xl lg:text-7xl font-black tracking-tight leading-[1.1] mb-6 font-serif text-white drop-shadow-lg">
                 AI Transformation & <br />
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-teal-500">
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-200 to-teal-200 drop-shadow-none">
                   Product Leader
                 </span>
               </h1>
-              <p className="text-xl md:text-2xl text-muted-foreground leading-relaxed max-w-xl">
+              <p className="text-xl md:text-2xl text-blue-50 leading-relaxed max-w-xl drop-shadow-md font-medium">
                 Orchestrating zero-to-one innovation. Unifying enterprise systems. Delivering measurable impact in mission-critical healthcare environments.
               </p>
             </motion.div>
@@ -80,26 +80,26 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
-              className="grid grid-cols-3 gap-6 py-6 border-y border-border/50"
+              className="grid grid-cols-3 gap-6 py-6 border-y border-white/20"
             >
-              <div>
-                <div className="text-3xl md:text-4xl font-black text-primary mb-1">
-                  $<AnimatedCounter value="32" suffix="M" />
+                <div>
+                  <div className="text-3xl md:text-4xl font-black text-white mb-1 drop-shadow-md">
+                    $<AnimatedCounter value="32" suffix="M" />
+                  </div>
+                  <div className="text-sm font-medium text-blue-100">Portfolio Value</div>
                 </div>
-                <div className="text-sm font-medium text-muted-foreground">Portfolio Value</div>
-              </div>
-              <div>
-                <div className="text-3xl md:text-4xl font-black text-primary mb-1">
-                  <AnimatedCounter value="188" suffix="%" />
+                <div>
+                  <div className="text-3xl md:text-4xl font-black text-white mb-1 drop-shadow-md">
+                    <AnimatedCounter value="188" suffix="%" />
+                  </div>
+                  <div className="text-sm font-medium text-blue-100">ROI Delivered</div>
                 </div>
-                <div className="text-sm font-medium text-muted-foreground">ROI Delivered</div>
-              </div>
-              <div>
-                <div className="text-3xl md:text-4xl font-black text-primary mb-1">
-                  <AnimatedCounter value="70" suffix="k+" />
+                <div>
+                  <div className="text-3xl md:text-4xl font-black text-white mb-1 drop-shadow-md">
+                    <AnimatedCounter value="70" suffix="k+" />
+                  </div>
+                  <div className="text-sm font-medium text-blue-100">Users Impacted</div>
                 </div>
-                <div className="text-sm font-medium text-muted-foreground">Users Impacted</div>
-              </div>
             </motion.div>
 
             {/* CTA Buttons */}
@@ -126,26 +126,26 @@ export default function HeroSection() {
               transition={{ duration: 0.6, delay: 0.8 }}
               className="flex flex-col gap-6"
             >
-              <div className="flex gap-6 text-sm font-medium text-muted-foreground">
-                <button onClick={() => document.getElementById('community')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-primary transition-colors">
+              <div className="flex gap-6 text-sm font-medium text-blue-100">
+                <button onClick={() => document.getElementById('community')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-white transition-colors drop-shadow-sm">
                   Community
                 </button>
-                <button onClick={() => document.getElementById('competencies')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-primary transition-colors">
+                <button onClick={() => document.getElementById('competencies')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-white transition-colors drop-shadow-sm">
                   Competencies
                 </button>
-                <button onClick={() => document.getElementById('testimonials')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-primary transition-colors">
+                <button onClick={() => document.getElementById('testimonials')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-white transition-colors drop-shadow-sm">
                   Testimonials
                 </button>
               </div>
 
-              <div className="flex gap-6 text-muted-foreground">
-                <a href="https://linkedin.com/in/jacquelynn-hochsprung" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+              <div className="flex gap-6 text-blue-100">
+                <a href="https://linkedin.com/in/jacquelynn-hochsprung" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors drop-shadow-sm">
                   <Linkedin className="h-6 w-6" />
                 </a>
-                <a href="mailto:jfm1124@gmail.com" className="hover:text-primary transition-colors">
+                <a href="mailto:jfm1124@gmail.com" className="hover:text-white transition-colors drop-shadow-sm">
                   <Mail className="h-6 w-6" />
                 </a>
-                <a href="tel:952-494-0945" className="hover:text-primary transition-colors">
+                <a href="tel:952-494-0945" className="hover:text-white transition-colors drop-shadow-sm">
                   <Phone className="h-6 w-6" />
                 </a>
               </div>
