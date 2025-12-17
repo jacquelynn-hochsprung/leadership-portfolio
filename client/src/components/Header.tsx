@@ -42,7 +42,7 @@ export default function Header() {
 
         {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center gap-8">
-          {['Community', 'Competencies', 'Testimonials'].map((item) => (
+          {['Competencies', 'Testimonials'].map((item) => (
             <button
               key={item}
               onClick={() => scrollToSection(item.toLowerCase())}
@@ -81,7 +81,7 @@ export default function Header() {
             className="md:hidden bg-white border-t border-slate-100 overflow-hidden"
           >
             <div className="container py-6 flex flex-col gap-4">
-              {['Community', 'Competencies', 'Testimonials'].map((item) => (
+              {['Competencies', 'Testimonials'].map((item) => (
                 <button
                   key={item}
                   onClick={() => scrollToSection(item.toLowerCase())}

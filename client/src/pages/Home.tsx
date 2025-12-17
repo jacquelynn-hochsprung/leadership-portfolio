@@ -1,6 +1,6 @@
 import HeroSection from '@/components/HeroSection';
 import TestimonialsSection from '@/components/TestimonialsSection';
-import CommunitySection from '@/components/CommunitySection';
+// import CommunitySection from '@/components/CommunitySection';
 import CompetenciesSection from '@/components/CompetenciesSection';
 
 import Footer from '@/components/Footer';
@@ -24,20 +24,7 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Community Section with Dark Blue Wave Background */}
-        <div id="community" className="relative">
-          <div className="absolute inset-0 z-0">
-            <img 
-              src="/community-dark-bg.png" 
-              alt="Dark Blue Wave Background" 
-              className="w-full h-full object-cover object-center"
-            />
-            <div className="absolute inset-0 bg-black/20 backdrop-blur-[1px]"></div>
-          </div>
-          <div className="relative z-10">
-            <CommunitySection />
-          </div>
-        </div>
+
 
         <div id="competencies"><CompetenciesSection /></div>
         <div id="testimonials"><TestimonialsSection /></div>
