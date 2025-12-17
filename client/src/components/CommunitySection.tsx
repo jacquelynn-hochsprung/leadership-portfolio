@@ -62,7 +62,7 @@ export default function CommunitySection() {
               </span>
             </h2>
             
-            <p className="text-lg text-blue-50 leading-relaxed drop-shadow-md font-medium">
+            <p className="text-lg text-white/90 leading-relaxed drop-shadow-md font-medium">
               Enterprise-wide community driving AI-ready ways of working, developer-first culture, and measurable efficiency gains through visionary thinking and pragmatic execution.
             </p>
 
@@ -72,9 +72,9 @@ export default function CommunitySection() {
                 { label: 'Operational Efficiency', value: '25%' },
                 { label: 'Portfolio Alignment', value: '100%' }
               ].map((stat, i) => (
-                <div key={i} className="p-4 rounded-xl bg-white/10 border border-white/20 backdrop-blur-md shadow-lg hover:bg-white/20 transition-colors">
+                <div key={i} className="p-4 rounded-xl bg-black/20 border border-white/10 backdrop-blur-md shadow-lg hover:bg-black/30 transition-colors">
                   <div className="text-3xl font-bold text-white mb-1 drop-shadow-md">{stat.value}</div>
-                  <div className="text-xs text-blue-100 font-medium">{stat.label}</div>
+                  <div className="text-xs text-white/80 font-medium">{stat.label}</div>
                 </div>
               ))}
             </div>
@@ -176,8 +176,8 @@ export default function CommunitySection() {
               whileHover={{ y: -5 }}
               className={`p-6 rounded-xl border transition-all cursor-pointer ${
                 activeTab === idx 
-                  ? 'bg-white/20 border-white/40 shadow-xl backdrop-blur-md' 
-                  : 'bg-white/5 border-white/10 hover:bg-white/10 backdrop-blur-sm'
+                  ? 'bg-black/40 border-white/30 shadow-xl backdrop-blur-md' 
+                  : 'bg-black/20 border-white/10 hover:bg-black/30 backdrop-blur-sm'
               }`}
               onClick={() => setActiveTab(idx)}
             >
@@ -185,7 +185,7 @@ export default function CommunitySection() {
                 <item.icon className="h-6 w-6" />
               </div>
               <h3 className="text-xl font-bold mb-3 text-white font-serif drop-shadow-md">{item.title}</h3>
-              <p className="text-blue-50 text-sm leading-relaxed font-medium">
+              <p className="text-white/90 text-sm leading-relaxed font-medium">
                 {item.description}
               </p>
             </motion.div>
@@ -193,11 +193,11 @@ export default function CommunitySection() {
         </div>
 
         {/* Resources / Downloads */}
-        <div className="bg-white/10 backdrop-blur-md rounded-2xl p-8 md:p-12 border border-white/20 shadow-xl">
+        <div className="bg-black/30 backdrop-blur-md rounded-2xl p-8 md:p-12 border border-white/10 shadow-xl">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
             <div>
               <h3 className="text-2xl font-bold mb-2 text-white font-serif drop-shadow-md">Change Leadership Resources</h3>
-              <p className="text-blue-50 max-w-xl font-medium">
+              <p className="text-white/90 max-w-xl font-medium">
                 Tools and guides developed to support the Digital Transformation Office reorganization and maintain innovation velocity.
               </p>
             </div>

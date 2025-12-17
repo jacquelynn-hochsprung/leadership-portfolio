@@ -9,23 +9,37 @@ export default function Home() {
   return (
     <div className="min-h-screen flex flex-col bg-background font-sans selection:bg-primary/20 selection:text-primary">
       <main className="flex-grow">
-        {/* Shared Background Container for Hero, Community, and Competencies */}
-        <div className="relative">
-          {/* Unified Background Image */}
+        {/* Hero Section with Silver Background */}
+        <div id="hero" className="relative">
           <div className="absolute inset-0 z-0">
             <img 
-              src="/hero-texture-bg.jpg" 
-              alt="Textured Blue Background" 
+              src="/hero-silver-bg.png" 
+              alt="Silver Texture Background" 
               className="w-full h-full object-cover object-center"
             />
-            {/* Overlay to ensure text readability if needed */}
-            <div className="absolute inset-0 bg-white/10 backdrop-blur-[1px]"></div>
+            <div className="absolute inset-0 bg-white/10"></div>
           </div>
-
-          {/* Content Sections with transparent backgrounds */}
           <div className="relative z-10">
-            <div id="hero"><HeroSection /></div>
-            <div id="community"><CommunitySection /></div>
+            <HeroSection />
+          </div>
+        </div>
+
+        {/* Community Section with Video Background */}
+        <div id="community" className="relative">
+          <div className="absolute inset-0 z-0">
+            <video
+              autoPlay
+              loop
+              muted
+              playsInline
+              className="w-full h-full object-cover"
+            >
+              <source src="/community-bg.mp4" type="video/mp4" />
+            </video>
+            <div className="absolute inset-0 bg-black/40 backdrop-blur-[1px]"></div>
+          </div>
+          <div className="relative z-10">
+            <CommunitySection />
           </div>
         </div>
 
