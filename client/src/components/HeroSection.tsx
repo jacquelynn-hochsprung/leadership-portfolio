@@ -134,9 +134,7 @@ export default function HeroSection() {
                 <button onClick={() => document.getElementById('competencies')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-teal-600 transition-colors">
                   Competencies
                 </button>
-                <button onClick={() => document.getElementById('testimonials')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-teal-600 transition-colors">
-                  Testimonials
-                </button>
+
               </div>
 
               <div className="flex gap-6 text-slate-500">
