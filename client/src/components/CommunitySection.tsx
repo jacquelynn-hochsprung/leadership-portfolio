@@ -44,7 +44,7 @@ export default function CommunitySection() {
   const [isExpanded, setIsExpanded] = useState(false);
 
   return (
-    <section className="py-24 relative overflow-hidden bg-transparent text-foreground">
+    <section className="pt-0 pb-24 relative overflow-hidden bg-transparent text-foreground">
       <div className="container relative z-10">
         <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
           

@@ -39,7 +39,7 @@ const AnimatedCounter = ({ value, suffix = "", duration = 2 }: { value: string, 
 
 export default function HeroSection() {
   return (
-    <section className="relative min-h-screen bg-transparent text-foreground overflow-hidden pt-24 md:pt-32 pb-20">
+    <section className="relative min-h-screen bg-transparent text-foreground overflow-hidden pt-24 md:pt-32 pb-8 md:pb-12">
 
       <div className="container relative z-10">
         <div className="grid lg:grid-cols-[1fr_1.2fr] gap-12 lg:gap-20 items-center">
@@ -113,7 +113,7 @@ export default function HeroSection() {
                 View Portfolio
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
-              <Button size="lg" variant="outline" className="h-14 px-8 text-lg font-semibold border-2 hover:bg-secondary/50 font-serif">
+              <Button size="lg" className="h-14 px-8 text-lg font-semibold bg-slate-300 text-slate-700 hover:bg-slate-400 hover:text-slate-800 shadow-lg font-serif border-none">
                 Download Resume
                 <Download className="ml-2 h-5 w-5" />
               </Button>
