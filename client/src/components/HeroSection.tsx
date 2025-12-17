@@ -39,7 +39,7 @@ const AnimatedCounter = ({ value, suffix = "", duration = 2 }: { value: string, 
 
 export default function HeroSection() {
   return (
-    <section className="relative min-h-screen bg-transparent text-slate-900 overflow-hidden pt-24 md:pt-32 pb-8 md:pb-12">
+    <section className="relative min-h-screen bg-transparent text-slate-800 overflow-hidden pt-24 md:pt-32 pb-8 md:pb-12">
 
       <div className="container relative z-10">
         <div className="grid lg:grid-cols-[1fr_1.2fr] gap-12 lg:gap-20 items-center">
@@ -70,7 +70,7 @@ export default function HeroSection() {
                   Product Leader
                 </span>
               </h1>
-              <p className="text-xl md:text-2xl text-slate-700 leading-relaxed max-w-xl font-medium">
+              <p className="text-xl md:text-2xl text-slate-600 leading-relaxed max-w-xl font-medium">
                 Orchestrating zero-to-one innovation. Unifying enterprise systems. Delivering measurable impact in mission-critical healthcare environments.
               </p>
             </motion.div>
@@ -81,24 +81,24 @@ export default function HeroSection() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
             >
-                <div className="grid grid-cols-3 gap-6 py-6 border-y border-slate-300">
+                <div className="grid grid-cols-3 gap-6 py-6 border-y border-slate-200">
                 <div>
-                  <div className="text-3xl md:text-4xl font-black text-slate-900 mb-1">
+                  <div className="text-3xl md:text-4xl font-black text-slate-800 mb-1">
                     $<AnimatedCounter value="32" suffix="M" />
                   </div>
-                  <div className="text-sm font-medium text-slate-600">Portfolio Value</div>
+                  <div className="text-sm font-medium text-slate-500">Portfolio Value</div>
                 </div>
                 <div>
-                  <div className="text-3xl md:text-4xl font-black text-slate-900 mb-1">
+                  <div className="text-3xl md:text-4xl font-black text-slate-800 mb-1">
                     <AnimatedCounter value="188" suffix="%" />
                   </div>
-                  <div className="text-sm font-medium text-slate-600">ROI Delivered</div>
+                  <div className="text-sm font-medium text-slate-500">ROI Delivered</div>
                 </div>
                 <div>
-                  <div className="text-3xl md:text-4xl font-black text-slate-900 mb-1">
+                  <div className="text-3xl md:text-4xl font-black text-slate-800 mb-1">
                     <AnimatedCounter value="70" suffix="k+" />
                   </div>
-                  <div className="text-sm font-medium text-slate-600">Users Impacted</div>
+                  <div className="text-sm font-medium text-slate-500">Users Impacted</div>
                 </div>
               </div>
             </motion.div>
@@ -127,7 +127,7 @@ export default function HeroSection() {
               transition={{ duration: 0.6, delay: 0.8 }}
               className="flex flex-col gap-6"
             >
-              <div className="flex gap-6 text-sm font-medium text-slate-600">
+              <div className="flex gap-6 text-sm font-medium text-slate-500">
                 <button onClick={() => document.getElementById('community')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-teal-600 transition-colors">
                   Community
                 </button>
@@ -139,7 +139,7 @@ export default function HeroSection() {
                 </button>
               </div>
 
-              <div className="flex gap-6 text-slate-600">
+              <div className="flex gap-6 text-slate-500">
                 <a href="https://linkedin.com/in/jacquelynn-hochsprung" target="_blank" rel="noopener noreferrer" className="hover:text-teal-600 transition-colors">
                   <Linkedin className="h-6 w-6" />
                 </a>

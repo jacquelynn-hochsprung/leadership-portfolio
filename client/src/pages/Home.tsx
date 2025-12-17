@@ -9,34 +9,30 @@ export default function Home() {
   return (
     <div className="min-h-screen flex flex-col bg-background font-sans selection:bg-primary/20 selection:text-primary">
       <main className="flex-grow">
-        {/* Hero Section with Silver Background */}
+        {/* Hero Section with Light Abstract Background */}
         <div id="hero" className="relative">
           <div className="absolute inset-0 z-0">
             <img 
-              src="/hero-silver-bg.png" 
-              alt="Silver Texture Background" 
+              src="/hero-light-bg.png" 
+              alt="Light Abstract Background" 
               className="w-full h-full object-cover object-center"
             />
-            <div className="absolute inset-0 bg-white/10"></div>
+            <div className="absolute inset-0 bg-white/30"></div>
           </div>
           <div className="relative z-10">
             <HeroSection />
           </div>
         </div>
 
-        {/* Community Section with Video Background */}
+        {/* Community Section with Dark Blue Wave Background */}
         <div id="community" className="relative">
           <div className="absolute inset-0 z-0">
-            <video
-              autoPlay
-              loop
-              muted
-              playsInline
-              className="w-full h-full object-cover"
-            >
-              <source src="/community-bg.mp4" type="video/mp4" />
-            </video>
-            <div className="absolute inset-0 bg-black/40 backdrop-blur-[1px]"></div>
+            <img 
+              src="/community-dark-bg.png" 
+              alt="Dark Blue Wave Background" 
+              className="w-full h-full object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-black/20 backdrop-blur-[1px]"></div>
           </div>
           <div className="relative z-10">
             <CommunitySection />
