@@ -39,18 +39,7 @@ const AnimatedCounter = ({ value, suffix = "", duration = 2 }: { value: string, 
 
 export default function HeroSection() {
   return (
-    <section className="relative min-h-screen bg-gradient-to-b from-white via-gray-50 to-white text-foreground overflow-hidden pt-24 md:pt-32 pb-20">
-      {/* Abstract Background Elements - Swiss Style Geometry */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-blue-50/50 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3" />
-        <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-teal-50/50 rounded-full blur-3xl translate-y-1/3 -translate-x-1/4" />
-        
-        {/* Grid Pattern */}
-        <div className="absolute inset-0 opacity-[0.03]" style={{
-          backgroundImage: 'linear-gradient(#0078D4 1px, transparent 1px), linear-gradient(90deg, #0078D4 1px, transparent 1px)',
-          backgroundSize: '40px 40px'
-        }}></div>
-      </div>
+    <section className="relative min-h-screen bg-transparent text-foreground overflow-hidden pt-24 md:pt-32 pb-20">
 
       <div className="container relative z-10">
         <div className="grid lg:grid-cols-[1fr_1.2fr] gap-12 lg:gap-20 items-center">

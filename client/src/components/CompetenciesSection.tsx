@@ -95,26 +95,13 @@ const competencies = [
 
 export default function CompetenciesSection() {
   return (
-    <section className="py-24 bg-slate-50 relative overflow-hidden">
-      {/* Background Video */}
-      <div className="absolute inset-0 z-0 opacity-10">
-        <video
-          autoPlay
-          loop
-          muted
-          playsInline
-          className="w-full h-full object-cover"
-        >
-          <source src="/video-34.mp4" type="video/mp4" />
-        </video>
-      </div>
-
+    <section className="py-24 bg-transparent relative overflow-hidden">
       <div className="container relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 font-serif text-slate-900">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 font-serif text-foreground">
             Core Competencies
           </h2>
-          <p className="text-xl text-slate-600">
+          <p className="text-xl text-muted-foreground">
             A comprehensive skillset bridging technical expertise, strategic vision, and human-centered leadership.
           </p>
         </div>
@@ -127,7 +114,7 @@ export default function CompetenciesSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="bg-white rounded-xl p-6 shadow-lg border border-slate-100 hover:shadow-xl transition-shadow"
+              className="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-lg border border-white/40 hover:shadow-xl transition-shadow"
             >
               <div className="flex justify-between items-start mb-4">
                 <div className="flex items-center gap-3">
