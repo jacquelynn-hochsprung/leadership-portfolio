@@ -43,10 +43,9 @@ export default function CommunitySection() {
   const [activeTab, setActiveTab] = useState(0);
   const [isExpanded, setIsExpanded] = useState(false);
 
-  return (
-    <section className="pt-0 pb-24 relative overflow-hidden bg-transparent text-white">
+  return (    <section className="pt-32 pb-24 relative overflow-hidden bg-transparent text-white">
       <div className="container relative z-10">
-        <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
+        <div className="grid lg:grid-cols-1 gap-16 items-center mb-20">
           
           {/* Left: Content */}
           <div className="space-y-8">
@@ -129,22 +128,9 @@ export default function CommunitySection() {
             </div>
           </div>
 
-          {/* Right: Video/Visual */}
-          <div className="relative aspect-square max-w-md mx-auto lg:ml-auto">
-            <div className="absolute inset-0 bg-gradient-to-tr from-teal-500/20 to-blue-500/20 rounded-full blur-3xl" />
-            <div className="relative h-full w-full rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-black/50 backdrop-blur-sm">
-              <img
-                src="/three-legged-stool-v2.png"
-                alt="Three-Legged Stool Model"
-                className="w-full h-full object-cover opacity-90"
-              />
-              
-              {/* Overlay Label */}
-              <div className="absolute bottom-6 left-6 right-6 p-4 bg-black/30 backdrop-blur-md rounded-xl border border-white/10">
-                <div className="text-sm font-medium text-slate-200 mb-1">The Framework</div>
-                <div className="text-lg font-bold text-white">Three-Legged Stool Model</div>
-              </div>
-            </div>
+          {/* Right: Video/Visual - Removed as it is redundant with the detailed view */}
+          <div className="hidden lg:block relative aspect-square max-w-md mx-auto lg:ml-auto opacity-0 pointer-events-none">
+             {/* Placeholder to maintain grid layout if needed, or we can adjust the grid cols */}
           </div>
         </div>
 
