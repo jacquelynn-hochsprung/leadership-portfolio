@@ -6,8 +6,17 @@ import {
   TrendingUp, 
   GitBranch, 
   Users, 
-  Download
+  Download,
+  ArrowRight
 } from 'lucide-react';
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+} from "@/components/ui/dialog";
 
 const frameworks = [
   {
@@ -88,6 +97,63 @@ export default function CommunitySection() {
                 </div>
               ))}
             </div>
+
+            <Dialog>
+              <DialogTrigger asChild>
+                <Button className="bg-teal-500 hover:bg-teal-600 text-white font-semibold px-6 py-6 h-auto text-lg shadow-lg shadow-teal-500/20 transition-all hover:scale-105">
+                  Learn More About the Model
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </Button>
+              </DialogTrigger>
+              <DialogContent className="max-w-3xl bg-slate-900 border-slate-800 text-white">
+                <DialogHeader>
+                  <DialogTitle className="text-2xl font-serif mb-2">The Three-Legged Stool Model</DialogTitle>
+                  <DialogDescription className="text-slate-400 text-base">
+                    A holistic framework for sustainable digital product innovation.
+                  </DialogDescription>
+                </DialogHeader>
+                <div className="grid md:grid-cols-2 gap-8 py-6">
+                  <div className="space-y-6">
+                    <div>
+                      <h4 className="text-lg font-semibold text-teal-400 mb-2 flex items-center gap-2">
+                        <Lightbulb className="h-5 w-5" /> Design (Desirability)
+                      </h4>
+                      <p className="text-slate-300 text-sm leading-relaxed">
+                        Focuses on human needs and user experience. It ensures we are solving the right problems for the right people, driving adoption and satisfaction.
+                      </p>
+                    </div>
+                    <div>
+                      <h4 className="text-lg font-semibold text-blue-400 mb-2 flex items-center gap-2">
+                        <TrendingUp className="h-5 w-5" /> Product (Viability)
+                      </h4>
+                      <p className="text-slate-300 text-sm leading-relaxed">
+                        Aligns innovation with business goals. It ensures that what we build creates sustainable value, generates ROI, and fits within the strategic roadmap.
+                      </p>
+                    </div>
+                    <div>
+                      <h4 className="text-lg font-semibold text-green-400 mb-2 flex items-center gap-2">
+                        <GitBranch className="h-5 w-5" /> Development (Feasibility)
+                      </h4>
+                      <p className="text-slate-300 text-sm leading-relaxed">
+                        Grounds ideas in technical reality. It ensures that solutions are scalable, secure, and maintainable within the enterprise ecosystem.
+                      </p>
+                    </div>
+                  </div>
+                  <div className="relative rounded-xl overflow-hidden border border-white/10 bg-black/50">
+                    <img 
+                      src="/three-legged-stool-v2.png" 
+                      alt="Three-Legged Stool Diagram" 
+                      className="w-full h-full object-cover opacity-90"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent p-6 flex items-end">
+                      <p className="text-white/90 text-sm italic">
+                        "Innovation requires all three legs to stand. If one is missing, the stool falls."
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </DialogContent>
+            </Dialog>
           </div>
 
           {/* Right: Video/Visual */}

@@ -130,22 +130,36 @@ export default function HeroSection() {
               </Button>
             </motion.div>
 
-            {/* Social Links */}
+            {/* Navigation Links */}
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.8 }}
-              className="flex gap-6 text-muted-foreground"
+              className="flex flex-col gap-6"
             >
-              <a href="https://linkedin.com/in/jacquelynn-hochsprung" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
-                <Linkedin className="h-6 w-6" />
-              </a>
-              <a href="mailto:jfm1124@gmail.com" className="hover:text-primary transition-colors">
-                <Mail className="h-6 w-6" />
-              </a>
-              <a href="tel:952-494-0945" className="hover:text-primary transition-colors">
-                <Phone className="h-6 w-6" />
-              </a>
+              <div className="flex gap-6 text-sm font-medium text-muted-foreground">
+                <button onClick={() => document.getElementById('community')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-primary transition-colors">
+                  Community
+                </button>
+                <button onClick={() => document.getElementById('competencies')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-primary transition-colors">
+                  Competencies
+                </button>
+                <button onClick={() => document.getElementById('testimonials')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-primary transition-colors">
+                  Testimonials
+                </button>
+              </div>
+
+              <div className="flex gap-6 text-muted-foreground">
+                <a href="https://linkedin.com/in/jacquelynn-hochsprung" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                  <Linkedin className="h-6 w-6" />
+                </a>
+                <a href="mailto:jfm1124@gmail.com" className="hover:text-primary transition-colors">
+                  <Mail className="h-6 w-6" />
+                </a>
+                <a href="tel:952-494-0945" className="hover:text-primary transition-colors">
+                  <Phone className="h-6 w-6" />
+                </a>
+              </div>
             </motion.div>
           </div>
 
