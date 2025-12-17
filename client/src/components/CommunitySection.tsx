@@ -88,28 +88,34 @@ export default function CommunitySection() {
               <div className="grid md:grid-cols-2 gap-8">
                 <div className="space-y-6">
                   <div>
-                    <h4 className="text-lg font-semibold text-teal-600 mb-2 flex items-center gap-2">
-                      <Lightbulb className="h-5 w-5" /> Design (Desirability)
-                    </h4>
-                    <p className="text-muted-foreground text-sm leading-relaxed">
-                      Focuses on human needs and user experience. It ensures we are solving the right problems for the right people, driving adoption and satisfaction.
-                    </p>
+                    <div className="p-4 rounded-lg bg-slate-900 border border-slate-800">
+                      <h4 className="text-lg font-semibold text-white mb-2 flex items-center gap-2">
+                        <Lightbulb className="h-5 w-5 text-teal-400" /> Design (Desirability)
+                      </h4>
+                      <p className="text-slate-300 text-sm leading-relaxed">
+                        Focuses on human needs and user experience. It ensures we are solving the right problems for the right people, driving adoption and satisfaction.
+                      </p>
+                    </div>
                   </div>
                   <div>
-                    <h4 className="text-lg font-semibold text-blue-600 mb-2 flex items-center gap-2">
-                      <TrendingUp className="h-5 w-5" /> Product (Viability)
-                    </h4>
-                    <p className="text-muted-foreground text-sm leading-relaxed">
-                      Aligns innovation with business goals. It ensures that what we build creates sustainable value, generates ROI, and fits within the strategic roadmap.
-                    </p>
+                    <div className="p-4 rounded-lg bg-slate-900 border border-slate-800">
+                      <h4 className="text-lg font-semibold text-white mb-2 flex items-center gap-2">
+                        <TrendingUp className="h-5 w-5 text-blue-400" /> Product (Viability)
+                      </h4>
+                      <p className="text-slate-300 text-sm leading-relaxed">
+                        Aligns innovation with business goals. It ensures that what we build creates sustainable value, generates ROI, and fits within the strategic roadmap.
+                      </p>
+                    </div>
                   </div>
                   <div>
-                    <h4 className="text-lg font-semibold text-green-600 mb-2 flex items-center gap-2">
-                      <GitBranch className="h-5 w-5" /> Development (Feasibility)
-                    </h4>
-                    <p className="text-muted-foreground text-sm leading-relaxed">
-                      Grounds ideas in technical reality. It ensures that solutions are scalable, secure, and maintainable within the enterprise ecosystem.
-                    </p>
+                    <div className="p-4 rounded-lg bg-slate-900 border border-slate-800">
+                      <h4 className="text-lg font-semibold text-white mb-2 flex items-center gap-2">
+                        <GitBranch className="h-5 w-5 text-green-400" /> Development (Feasibility)
+                      </h4>
+                      <p className="text-slate-300 text-sm leading-relaxed">
+                        Grounds ideas in technical reality. It ensures that solutions are scalable, secure, and maintainable within the enterprise ecosystem.
+                      </p>
+                    </div>
                   </div>
                 </div>
                 <div className="relative rounded-xl overflow-hidden border border-white/20 bg-black/5 shadow-inner">
