@@ -79,74 +79,54 @@ export default function CommunitySection() {
               ))}
             </div>
 
-            <Button 
-              onClick={() => setIsExpanded(!isExpanded)}
-              className="bg-teal-500 hover:bg-teal-600 text-white font-semibold px-6 py-6 h-auto text-lg shadow-lg shadow-teal-500/20 transition-all hover:scale-105"
-            >
-              {isExpanded ? 'Hide Model Details' : 'Learn More About the Model'}
-              {isExpanded ? <ChevronUp className="ml-2 h-5 w-5" /> : <ChevronDown className="ml-2 h-5 w-5" />}
-            </Button>
-
-            <AnimatePresence>
-              {isExpanded && (
-                <motion.div
-                  initial={{ opacity: 0, height: 0 }}
-                  animate={{ opacity: 1, height: 'auto' }}
-                  exit={{ opacity: 0, height: 0 }}
-                  transition={{ duration: 0.3 }}
-                  className="overflow-hidden"
-                >
-                  <div className="mt-6 p-6 rounded-xl bg-white/80 backdrop-blur-md border border-white/40 shadow-xl">
-                    <div className="mb-6">
-                      <h3 className="text-2xl font-serif mb-2 text-foreground">The Three-Legged Stool Model</h3>
-                      <p className="text-muted-foreground text-base">
-                        A holistic framework for sustainable digital product innovation.
-                      </p>
-                    </div>
-                    <div className="grid md:grid-cols-2 gap-8">
-                      <div className="space-y-6">
-                        <div>
-                          <h4 className="text-lg font-semibold text-teal-600 mb-2 flex items-center gap-2">
-                            <Lightbulb className="h-5 w-5" /> Design (Desirability)
-                          </h4>
-                          <p className="text-muted-foreground text-sm leading-relaxed">
-                            Focuses on human needs and user experience. It ensures we are solving the right problems for the right people, driving adoption and satisfaction.
-                          </p>
-                        </div>
-                        <div>
-                          <h4 className="text-lg font-semibold text-blue-600 mb-2 flex items-center gap-2">
-                            <TrendingUp className="h-5 w-5" /> Product (Viability)
-                          </h4>
-                          <p className="text-muted-foreground text-sm leading-relaxed">
-                            Aligns innovation with business goals. It ensures that what we build creates sustainable value, generates ROI, and fits within the strategic roadmap.
-                          </p>
-                        </div>
-                        <div>
-                          <h4 className="text-lg font-semibold text-green-600 mb-2 flex items-center gap-2">
-                            <GitBranch className="h-5 w-5" /> Development (Feasibility)
-                          </h4>
-                          <p className="text-muted-foreground text-sm leading-relaxed">
-                            Grounds ideas in technical reality. It ensures that solutions are scalable, secure, and maintainable within the enterprise ecosystem.
-                          </p>
-                        </div>
-                      </div>
-                      <div className="relative rounded-xl overflow-hidden border border-white/20 bg-black/5 shadow-inner">
-                        <img 
-                          src="/three-legged-stool-v2.png" 
-                          alt="Three-Legged Stool Diagram" 
-                          className="w-full h-full object-cover opacity-90"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent p-6 flex items-end">
-                          <p className="text-white/90 text-sm italic font-medium">
-                            "Innovation requires all three legs to stand. If one is missing, the stool falls."
-                          </p>
-                        </div>
-                      </div>
-                    </div>
+            <div className="mt-6 p-6 rounded-xl bg-white/80 backdrop-blur-md border border-white/40 shadow-xl">
+              <div className="mb-6">
+                <h3 className="text-2xl font-serif mb-2 text-foreground">The Three-Legged Stool Model</h3>
+                <p className="text-muted-foreground text-base">
+                  A holistic framework for sustainable digital product innovation.
+                </p>
+              </div>
+              <div className="grid md:grid-cols-2 gap-8">
+                <div className="space-y-6">
+                  <div>
+                    <h4 className="text-lg font-semibold text-teal-600 mb-2 flex items-center gap-2">
+                      <Lightbulb className="h-5 w-5" /> Design (Desirability)
+                    </h4>
+                    <p className="text-muted-foreground text-sm leading-relaxed">
+                      Focuses on human needs and user experience. It ensures we are solving the right problems for the right people, driving adoption and satisfaction.
+                    </p>
                   </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
+                  <div>
+                    <h4 className="text-lg font-semibold text-blue-600 mb-2 flex items-center gap-2">
+                      <TrendingUp className="h-5 w-5" /> Product (Viability)
+                    </h4>
+                    <p className="text-muted-foreground text-sm leading-relaxed">
+                      Aligns innovation with business goals. It ensures that what we build creates sustainable value, generates ROI, and fits within the strategic roadmap.
+                    </p>
+                  </div>
+                  <div>
+                    <h4 className="text-lg font-semibold text-green-600 mb-2 flex items-center gap-2">
+                      <GitBranch className="h-5 w-5" /> Development (Feasibility)
+                    </h4>
+                    <p className="text-muted-foreground text-sm leading-relaxed">
+                      Grounds ideas in technical reality. It ensures that solutions are scalable, secure, and maintainable within the enterprise ecosystem.
+                    </p>
+                  </div>
+                </div>
+                <div className="relative rounded-xl overflow-hidden border border-white/20 bg-black/5 shadow-inner">
+                  <img 
+                    src="/three-legged-stool-v2.png" 
+                    alt="Three-Legged Stool Diagram" 
+                    className="w-full h-full object-cover opacity-90"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent p-6 flex items-end">
+                    <p className="text-white/90 text-sm italic font-medium">
+                      "Innovation requires all three legs to stand. If one is missing, the stool falls."
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
 
           {/* Right: Video/Visual */}
