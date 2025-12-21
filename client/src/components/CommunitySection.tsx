@@ -88,34 +88,46 @@ export default function CommunitySection() {
               <div className="grid md:grid-cols-2 gap-8">
                 <div className="space-y-6">
                   <div>
-                    <div className="p-4 rounded-lg bg-slate-900 border border-slate-800">
+                    <motion.div 
+                      whileHover={{ y: -4, backgroundColor: 'rgba(30, 41, 59, 1)' }}
+                      transition={{ duration: 0.2 }}
+                      className="p-4 rounded-lg bg-slate-900 border border-slate-800 cursor-default shadow-sm hover:shadow-md hover:border-slate-700"
+                    >
                       <h4 className="text-lg font-semibold text-white mb-2 flex items-center gap-2">
                         <Lightbulb className="h-5 w-5 text-teal-400" /> Design (Desirability)
                       </h4>
                       <p className="text-slate-300 text-sm leading-relaxed">
                         Focuses on human needs and user experience. It ensures we are solving the right problems for the right people, driving adoption and satisfaction.
                       </p>
-                    </div>
+                    </motion.div>
                   </div>
                   <div>
-                    <div className="p-4 rounded-lg bg-slate-900 border border-slate-800">
+                    <motion.div 
+                      whileHover={{ y: -4, backgroundColor: 'rgba(30, 41, 59, 1)' }}
+                      transition={{ duration: 0.2 }}
+                      className="p-4 rounded-lg bg-slate-900 border border-slate-800 cursor-default shadow-sm hover:shadow-md hover:border-slate-700"
+                    >
                       <h4 className="text-lg font-semibold text-white mb-2 flex items-center gap-2">
                         <TrendingUp className="h-5 w-5 text-blue-400" /> Product (Viability)
                       </h4>
                       <p className="text-slate-300 text-sm leading-relaxed">
                         Aligns innovation with business goals. It ensures that what we build creates sustainable value, generates ROI, and fits within the strategic roadmap.
                       </p>
-                    </div>
+                    </motion.div>
                   </div>
                   <div>
-                    <div className="p-4 rounded-lg bg-slate-900 border border-slate-800">
+                    <motion.div 
+                      whileHover={{ y: -4, backgroundColor: 'rgba(30, 41, 59, 1)' }}
+                      transition={{ duration: 0.2 }}
+                      className="p-4 rounded-lg bg-slate-900 border border-slate-800 cursor-default shadow-sm hover:shadow-md hover:border-slate-700"
+                    >
                       <h4 className="text-lg font-semibold text-white mb-2 flex items-center gap-2">
                         <GitBranch className="h-5 w-5 text-green-400" /> Development (Feasibility)
                       </h4>
                       <p className="text-slate-300 text-sm leading-relaxed">
                         Grounds ideas in technical reality. It ensures that solutions are scalable, secure, and maintainable within the enterprise ecosystem.
                       </p>
-                    </div>
+                    </motion.div>
                   </div>
                 </div>
                 <div className="relative rounded-xl overflow-hidden border border-white/20 bg-black/5 shadow-inner">
