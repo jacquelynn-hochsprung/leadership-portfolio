@@ -17,24 +17,27 @@ const frameworks = [
     id: 'design',
     title: 'Design',
     icon: Lightbulb,
-    color: 'text-yellow-400',
-    bg: 'bg-yellow-400/10',
+    color: 'text-white',
+    bg: 'bg-teal-900/80 border-teal-700/50 hover:bg-teal-900',
+    iconBg: 'bg-teal-500/20',
     description: 'Human-centered innovation championing user-centered design thinking. Prioritizing real-world challenges to achieve 70+ NPS scores and 92% adoption rates.'
   },
   {
     id: 'product',
     title: 'Product',
     icon: TrendingUp,
-    color: 'text-blue-400',
-    bg: 'bg-blue-400/10',
+    color: 'text-white',
+    bg: 'bg-blue-900/80 border-blue-700/50 hover:bg-blue-900',
+    iconBg: 'bg-blue-500/20',
     description: 'Strategic product vision translating ambitious innovation into practical roadmaps. Driving $32M+ in business impact with 188% peak ROI.'
   },
   {
     id: 'dev',
     title: 'Development',
     icon: GitBranch,
-    color: 'text-green-400',
-    bg: 'bg-green-400/10',
+    color: 'text-white',
+    bg: 'bg-green-900/80 border-green-700/50 hover:bg-green-900',
+    iconBg: 'bg-green-500/20',
     description: 'Cross-functional orchestration bringing engineering, design, and business teams together. Balancing empathy with precision across diverse ecosystems.'
   }
 ];
@@ -157,15 +160,11 @@ export default function CommunitySection() {
           {frameworks.map((item, idx) => (
             <motion.div
               key={item.id}
-              whileHover={{ y: -5 }}
-              className={`p-6 rounded-xl border transition-all cursor-pointer ${
-                activeTab === idx 
-                  ? 'bg-black/40 border-white/30 shadow-xl backdrop-blur-md' 
-                  : 'bg-black/20 border-white/10 hover:bg-black/30 backdrop-blur-sm'
-              }`}
+              whileHover={{ y: -8, scale: 1.02 }}
+              className={`p-6 rounded-xl border transition-all cursor-pointer shadow-lg backdrop-blur-md ${item.bg}`}
               onClick={() => setActiveTab(idx)}
             >
-              <div className={`w-12 h-12 rounded-lg flex items-center justify-center mb-4 bg-white/10 backdrop-blur-sm text-white border border-white/20`}>
+              <div className={`w-12 h-12 rounded-lg flex items-center justify-center mb-4 ${item.iconBg} text-white border border-white/10`}>
                 <item.icon className="h-6 w-6" />
               </div>
               <h3 className="text-xl font-bold mb-3 text-white font-serif drop-shadow-md">{item.title}</h3>
