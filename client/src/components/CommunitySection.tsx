@@ -18,8 +18,8 @@ const frameworks = [
     title: 'Design',
     icon: Lightbulb,
     color: 'text-white',
-    bg: 'bg-teal-900/80 border-teal-700/50 hover:bg-teal-900',
-    iconBg: 'bg-teal-500/20',
+    bg: 'bg-[#00CC99] border-teal-400/50 hover:bg-[#00B386]',
+    iconBg: 'bg-white/20',
     description: 'Human-centered innovation championing user-centered design thinking. Prioritizing real-world challenges to achieve 70+ NPS scores and 92% adoption rates.'
   },
   {
@@ -27,8 +27,8 @@ const frameworks = [
     title: 'Product',
     icon: TrendingUp,
     color: 'text-white',
-    bg: 'bg-blue-900/80 border-blue-700/50 hover:bg-blue-900',
-    iconBg: 'bg-blue-500/20',
+    bg: 'bg-[#3B82F6] border-blue-400/50 hover:bg-[#2563EB]',
+    iconBg: 'bg-white/20',
     description: 'Strategic product vision translating ambitious innovation into practical roadmaps. Driving $32M+ in business impact with 188% peak ROI.'
   },
   {
@@ -36,8 +36,8 @@ const frameworks = [
     title: 'Development',
     icon: GitBranch,
     color: 'text-white',
-    bg: 'bg-green-900/80 border-green-700/50 hover:bg-green-900',
-    iconBg: 'bg-green-500/20',
+    bg: 'bg-[#10B981] border-green-400/50 hover:bg-[#059669]',
+    iconBg: 'bg-white/20',
     description: 'Cross-functional orchestration bringing engineering, design, and business teams together. Balancing empathy with precision across diverse ecosystems.'
   }
 ];
