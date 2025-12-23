@@ -6,7 +6,8 @@ import {
   Users, 
   Lightbulb, 
   Briefcase, 
-  MessageSquare 
+  MessageSquare,
+  TrendingUp
 } from 'lucide-react';
 
 const competencies = [
@@ -119,7 +120,7 @@ export default function CompetenciesSection() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid md:grid-cols-2 gap-6 mb-12">
           {competencies.map((item, index) => (
             <motion.div
               key={index}
@@ -162,6 +163,29 @@ export default function CompetenciesSection() {
             </motion.div>
           ))}
         </div>
+
+        {/* Leadership & Promotion Velocity Card */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="max-w-3xl mx-auto bg-gradient-to-br from-white to-blue-50 rounded-2xl p-8 md:p-10 shadow-xl border border-blue-100 relative overflow-hidden"
+        >
+          <div className="flex flex-col md:flex-row gap-6 items-start">
+            <div className="p-3 bg-orange-100 rounded-xl shrink-0">
+              <TrendingUp className="h-8 w-8 text-orange-600" />
+            </div>
+            <div>
+              <h3 className="text-2xl md:text-3xl font-bold font-serif text-blue-900 mb-4">
+                Leadership & Promotion Velocity
+              </h3>
+              <p className="text-slate-700 text-lg leading-relaxed font-medium">
+                Recognized for growth mindset leadership and data-driven approach to digital transformation. 
+                Career progression reflects consistent excellence: <span className="font-bold text-teal-700">3 out-of-cycle promotions</span> and <span className="font-bold text-teal-700">2 in-cycle promotions</span> since <span className="font-bold text-teal-700">2008</span>, advancing from individual contributor to enterprise-level strategic roles based on sustained performance and positive 360-degree leadership reviews.
+              </p>
+            </div>
+          </div>
+        </motion.div>
       </div>
     </section>
   );
