@@ -40,6 +40,8 @@ const AnimatedCounter = ({ value, suffix = "", duration = 2 }: { value: string, 
 export default function HeroSection() {
   return (
     <section className="relative min-h-screen bg-transparent text-slate-800 overflow-hidden pt-24 md:pt-32 pb-8 md:pb-12">
+      {/* Subtle Overlay */}
+      <div className="absolute inset-0 bg-gradient-to-br from-teal-50/40 to-blue-50/40 pointer-events-none z-0" />
 
       <div className="container relative z-10">
         <div className="grid lg:grid-cols-[1fr_1.2fr] gap-12 lg:gap-20 items-center">
