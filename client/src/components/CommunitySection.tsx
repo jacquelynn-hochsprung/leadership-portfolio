@@ -18,7 +18,7 @@ const frameworks = [
     title: 'Design',
     icon: Lightbulb,
     color: 'text-white',
-    bg: 'bg-[#00CC99] border-teal-400/50 hover:bg-[#00B386]',
+    bg: 'bg-[#A855F7] border-purple-400/50 hover:bg-[#9333EA]',
     iconBg: 'bg-white/20',
     description: 'Human-centered innovation championing user-centered design thinking. Prioritizing real-world challenges to achieve 70+ NPS scores and 92% adoption rates.'
   },
@@ -97,7 +97,7 @@ export default function CommunitySection() {
                       className="p-4 rounded-lg bg-slate-900 border border-slate-800 cursor-default shadow-sm hover:shadow-md hover:border-slate-700"
                     >
                       <h4 className="text-lg font-semibold text-white mb-2 flex items-center gap-2">
-                        <Lightbulb className="h-5 w-5 text-teal-400" /> Design (Desirability)
+                        <Lightbulb className="h-5 w-5 text-purple-400" /> Design (Desirability)
                       </h4>
                       <p className="text-slate-300 text-sm leading-relaxed">
                         Focuses on human needs and user experience. It ensures we are solving the right problems for the right people, driving adoption and satisfaction.
