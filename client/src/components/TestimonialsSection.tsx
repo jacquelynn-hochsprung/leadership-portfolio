@@ -28,7 +28,7 @@ export default function TestimonialsSection() {
   };
 
   return (
-    <section className="py-24 relative overflow-hidden">
+    <section className="py-24 relative overflow-hidden bg-slate-900">
       {/* Background - Video with Image Fallback */}
       <div className="absolute inset-0 z-0">
         {/* Image Fallback / Overlay */}
@@ -49,7 +49,7 @@ export default function TestimonialsSection() {
       <div className="container relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-8">
           <Badge className="mb-4 bg-blue-100 text-primary hover:bg-blue-200 border-none">Endorsements</Badge>
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight font-serif text-slate-900">
+          <h2 className="text-4xl md:text-5xl font-bold tracking-tight font-serif text-white drop-shadow-md">
             Trusted by Industry Leadership & Colleagues
           </h2>
         </div>
