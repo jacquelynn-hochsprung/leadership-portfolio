@@ -96,7 +96,7 @@ export default function CommunitySection() {
                       transition={{ duration: 0.2 }}
                       className="p-4 rounded-lg bg-slate-900 border border-slate-800 cursor-default shadow-sm hover:shadow-md hover:border-slate-700"
                     >
-                      <h4 className="text-lg font-semibold text-white mb-2 flex items-center gap-2">
+                      <h4 className="text-lg font-bold font-serif text-white mb-2 flex items-center gap-2">
                         <Lightbulb className="h-5 w-5 text-purple-400" /> Design (Desirability)
                       </h4>
                       <p className="text-slate-300 text-sm leading-relaxed">
@@ -110,7 +110,7 @@ export default function CommunitySection() {
                       transition={{ duration: 0.2 }}
                       className="p-4 rounded-lg bg-slate-900 border border-slate-800 cursor-default shadow-sm hover:shadow-md hover:border-slate-700"
                     >
-                      <h4 className="text-lg font-semibold text-white mb-2 flex items-center gap-2">
+                      <h4 className="text-lg font-bold font-serif text-white mb-2 flex items-center gap-2">
                         <TrendingUp className="h-5 w-5 text-blue-400" /> Product (Viability)
                       </h4>
                       <p className="text-slate-300 text-sm leading-relaxed">
@@ -124,7 +124,7 @@ export default function CommunitySection() {
                       transition={{ duration: 0.2 }}
                       className="p-4 rounded-lg bg-slate-900 border border-slate-800 cursor-default shadow-sm hover:shadow-md hover:border-slate-700"
                     >
-                      <h4 className="text-lg font-semibold text-white mb-2 flex items-center gap-2">
+                      <h4 className="text-lg font-bold font-serif text-white mb-2 flex items-center gap-2">
                         <GitBranch className="h-5 w-5 text-green-400" /> Development (Feasibility)
                       </h4>
                       <p className="text-slate-300 text-sm leading-relaxed">
