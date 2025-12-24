@@ -34,7 +34,7 @@ export default function Header() {
       <div className="container flex items-center justify-between">
         {/* Logo / Name */}
         <div 
-          className="font-serif font-bold text-xl md:text-2xl cursor-pointer text-slate-900"
+          className={`font-serif font-bold text-xl md:text-2xl cursor-pointer transition-colors ${isScrolled || isMobileMenuOpen ? 'text-slate-900' : 'text-white'}`}
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
         >
           JH<span className="text-teal-600">.</span>
@@ -46,17 +46,17 @@ export default function Header() {
             <button
               key={item}
               onClick={() => scrollToSection(item.toLowerCase())}
-              className="text-sm font-medium text-slate-600 hover:text-teal-600 transition-colors"
+              className={`text-sm font-medium transition-colors hover:text-teal-600 ${isScrolled ? 'text-slate-600' : 'text-white/90 hover:text-white'}`}
             >
               {item}
             </button>
           ))}
           <div className="h-4 w-px bg-slate-300 mx-2" />
           <div className="flex items-center gap-4">
-            <a href="https://linkedin.com/in/jacquelynn-hochsprung" target="_blank" rel="noopener noreferrer" className="text-slate-500 hover:text-teal-600 transition-colors">
+            <a href="https://linkedin.com/in/jacquelynn-hochsprung" target="_blank" rel="noopener noreferrer" className={`transition-colors hover:text-teal-600 ${isScrolled ? 'text-slate-500' : 'text-white/80 hover:text-white'}`}>
               <Linkedin className="h-5 w-5" />
             </a>
-            <a href="mailto:jfm1124@gmail.com" className="text-slate-500 hover:text-teal-600 transition-colors">
+            <a href="mailto:jfm1124@gmail.com" className={`transition-colors hover:text-teal-600 ${isScrolled ? 'text-slate-500' : 'text-white/80 hover:text-white'}`}>
               <Mail className="h-5 w-5" />
             </a>
           </div>
@@ -64,7 +64,7 @@ export default function Header() {
 
         {/* Mobile Menu Toggle */}
         <button 
-          className="md:hidden p-2 text-slate-700"
+          className={`md:hidden p-2 transition-colors ${isScrolled || isMobileMenuOpen ? 'text-slate-700' : 'text-white'}`}
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
         >
           {isMobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
