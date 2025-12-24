@@ -42,7 +42,7 @@ export default function TestimonialsSection() {
           playsInline
           className="absolute inset-0 w-full h-full object-cover"
         >
-          <source src="/testimonials-bg-new.mp4" type="video/mp4" />
+          <source src="/testimonials-bg-slow.mp4" type="video/mp4" />
         </video>
       </div>
       
