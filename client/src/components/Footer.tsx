@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           
           <div className="col-span-2">
-            <h3 className="text-white text-xl font-bold mb-4">Jacquelynn Hochsprung</h3>
+            <h3 className="text-white text-xl font-bold font-serif mb-4">Jacquelynn Hochsprung</h3>
             <p className="max-w-sm leading-relaxed mb-6">
               Principal Product Manager specializing in AI transformation, enterprise platform leadership, and building developer-first cultures.
             </p>
@@ -22,7 +22,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-white font-semibold mb-4">Portfolio Network</h4>
+            <h4 className="text-white font-semibold font-serif mb-4">Portfolio Network</h4>
             <ul className="space-y-3 text-sm">
               <li>
                 <a href="https://jacquelynnhochsprungprofile.manus.space" className="hover:text-teal-400 transition-colors flex items-center gap-2">
@@ -43,7 +43,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-white font-semibold mb-4">Contact</h4>
+            <h4 className="text-white font-semibold font-serif mb-4">Contact</h4>
             <ul className="space-y-3 text-sm">
               <li>
                 <a href="mailto:jfm1124@gmail.com" className="hover:text-white transition-colors">
