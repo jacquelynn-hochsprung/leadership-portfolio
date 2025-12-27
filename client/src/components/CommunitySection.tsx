@@ -18,7 +18,7 @@ const frameworks = [
     title: 'Design',
     icon: Lightbulb,
     color: 'text-white',
-    bg: 'bg-[#7C3AED] border-violet-400/50 hover:bg-[#6D28D9]',
+    bg: 'bg-gradient-to-br from-purple-600 to-fuchsia-600 border-fuchsia-400/50 hover:from-purple-700 hover:to-fuchsia-700',
     iconBg: 'bg-white/20',
     description: 'Human-centered innovation championing user-centered design thinking. Prioritizing real-world challenges to achieve 70+ NPS scores and 92% adoption rates.'
   },
@@ -27,7 +27,7 @@ const frameworks = [
     title: 'Product',
     icon: TrendingUp,
     color: 'text-white',
-    bg: 'bg-[#3B82F6] border-blue-400/50 hover:bg-[#2563EB]',
+    bg: 'bg-[#1d4ed8] border-blue-500/50 hover:bg-[#1e40af]',
     iconBg: 'bg-white/20',
     description: 'Strategic product vision translating ambitious innovation into practical roadmaps. Driving $32M+ in business impact with 188% peak ROI.'
   },
@@ -35,8 +35,8 @@ const frameworks = [
     id: 'dev',
     title: 'Development',
     icon: GitBranch,
-    color: 'text-white',
-    bg: 'bg-[#20b9bc] border-teal-400/50 hover:bg-[#18afa5]',
+    color: 'text-slate-900',
+    bg: 'bg-[#dbeafe] border-blue-200 hover:bg-[#bfdbfe]',
     iconBg: 'bg-white/20',
     description: 'Cross-functional orchestration bringing engineering, design, and business teams together. Balancing empathy with precision across diverse ecosystems.'
   }
@@ -59,7 +59,7 @@ export default function CommunitySection() {
             
             <h2 className="text-4xl md:text-5xl font-bold leading-tight font-serif text-white drop-shadow-lg">
               Digital Product Innovation <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-200 to-blue-200 drop-shadow-none">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-fuchsia-300 via-blue-300 to-sky-200 drop-shadow-none">
                 Community of Practice
               </span>
             </h2>
@@ -97,7 +97,7 @@ export default function CommunitySection() {
                       className="p-4 rounded-lg bg-slate-900 border border-slate-800 cursor-default shadow-sm hover:shadow-md hover:border-slate-700"
                     >
                       <h4 className="text-lg font-bold font-serif text-white mb-2 flex items-center gap-2">
-                        <Lightbulb className="h-5 w-5 text-violet-400" /> Design (Desirability)
+                        <Lightbulb className="h-5 w-5 text-fuchsia-400" /> Design (Desirability)
                       </h4>
                       <p className="text-slate-300 text-sm leading-relaxed">
                         Focuses on human needs and user experience. It ensures we are solving the right problems for the right people, driving adoption and satisfaction.
@@ -111,7 +111,7 @@ export default function CommunitySection() {
                       className="p-4 rounded-lg bg-slate-900 border border-slate-800 cursor-default shadow-sm hover:shadow-md hover:border-slate-700"
                     >
                       <h4 className="text-lg font-bold font-serif text-white mb-2 flex items-center gap-2">
-                        <TrendingUp className="h-5 w-5 text-blue-400" /> Product (Viability)
+                        <TrendingUp className="h-5 w-5 text-blue-500" /> Product (Viability)
                       </h4>
                       <p className="text-slate-300 text-sm leading-relaxed">
                         Aligns innovation with business goals. It ensures that what we build creates sustainable value, generates ROI, and fits within the strategic roadmap.
@@ -125,7 +125,7 @@ export default function CommunitySection() {
                       className="p-4 rounded-lg bg-slate-900 border border-slate-800 cursor-default shadow-sm hover:shadow-md hover:border-slate-700"
                     >
                       <h4 className="text-lg font-bold font-serif text-white mb-2 flex items-center gap-2">
-                        <GitBranch className="h-5 w-5 text-green-400" /> Development (Feasibility)
+                        <GitBranch className="h-5 w-5 text-blue-300" /> Development (Feasibility)
                       </h4>
                       <p className="text-slate-300 text-sm leading-relaxed">
                         Grounds ideas in technical reality. It ensures that solutions are scalable, secure, and maintainable within the enterprise ecosystem.
