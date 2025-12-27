@@ -36,7 +36,7 @@ const frameworks = [
     title: 'Development',
     icon: GitBranch,
     color: 'text-white',
-    bg: 'bg-[#10B981] border-green-400/50 hover:bg-[#059669]',
+    bg: 'bg-[#20b9bc] border-teal-400/50 hover:bg-[#18afa5]',
     iconBg: 'bg-white/20',
     description: 'Cross-functional orchestration bringing engineering, design, and business teams together. Balancing empathy with precision across diverse ecosystems.'
   }
@@ -189,7 +189,7 @@ export default function CommunitySection() {
                 <Download className="mr-2 h-4 w-4" />
                 Interview Guide
               </Button>
-              <Button className="bg-teal-600 hover:bg-teal-700 text-white border-none">
+              <Button className="bg-[#e3cee8] hover:bg-[#d6bcdb] text-[#080808] border-none">
                 <Download className="mr-2 h-4 w-4" />
                 Implementation Plan
               </Button>
