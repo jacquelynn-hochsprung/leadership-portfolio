@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Button } from '@/components/ui/button';
+import CountUp from './CountUp';
 import { 
   Lightbulb, 
   TrendingUp, 
@@ -70,12 +71,18 @@ export default function CommunitySection() {
 
             <div className="grid grid-cols-3 gap-4 pt-4">
               {[
-                { label: 'Faster Integrations', value: '75%' },
-                { label: 'Operational Efficiency', value: '25%' },
-                { label: 'Portfolio Alignment', value: '100%' }
+                { label: 'Faster Integrations', value: 75 },
+                { label: 'Operational Efficiency', value: 25 },
+                { label: 'Portfolio Alignment', value: 100 }
               ].map((stat, i) => (
                 <div key={i} className="p-4 rounded-xl bg-black/20 border border-white/10 backdrop-blur-md shadow-lg hover:bg-black/30 transition-colors">
-                  <div className="text-3xl font-bold text-white mb-1 drop-shadow-md">{stat.value}</div>
+                  <div className="text-4xl font-bold font-serif mb-1 drop-shadow-md">
+                    <CountUp 
+                      end={stat.value} 
+                      suffix="%" 
+                      className="text-transparent bg-clip-text bg-gradient-to-r from-fuchsia-300 via-blue-300 to-sky-200"
+                    />
+                  </div>
                   <div className="text-xs text-white/80 font-medium">{stat.label}</div>
                 </div>
               ))}
