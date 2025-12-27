@@ -37,8 +37,8 @@ const frameworks = [
     title: 'Development',
     icon: GitBranch,
     color: 'text-slate-900',
-    bg: 'bg-[#dbeafe] border-blue-300 shadow-lg shadow-blue-900/20 hover:bg-[#bfdbfe] hover:shadow-blue-900/30',
-    iconBg: 'bg-white/20',
+    bg: 'bg-[#bfdbfe] border-blue-300 shadow-lg shadow-blue-900/20 hover:bg-[#93c5fd] hover:shadow-blue-900/30',
+    iconBg: 'bg-white/40',
     description: 'Cross-functional orchestration bringing engineering, design, and business teams together. Balancing empathy with precision across diverse ecosystems.'
   }
 ];
