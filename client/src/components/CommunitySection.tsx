@@ -125,7 +125,7 @@ export default function CommunitySection() {
                       className="p-4 rounded-lg bg-slate-900 border border-slate-800 cursor-default shadow-sm hover:shadow-md hover:border-slate-700"
                     >
                       <h4 className="text-lg font-bold font-serif text-white mb-2 flex items-center gap-2">
-                        <GitBranch className="h-5 w-5 text-blue-700" /> Development (Feasibility)
+                        <GitBranch className="h-5 w-5 text-blue-300" /> Development (Feasibility)
                       </h4>
                       <p className="text-slate-300 text-sm leading-relaxed">
                         Grounds ideas in technical reality. It ensures that solutions are scalable, secure, and maintainable within the enterprise ecosystem.
@@ -164,7 +164,7 @@ export default function CommunitySection() {
               className={`p-6 rounded-xl border transition-all cursor-pointer shadow-lg backdrop-blur-md ${item.bg}`}
               onClick={() => setActiveTab(idx)}
             >
-              <div className={`w-12 h-12 rounded-lg flex items-center justify-center mb-4 ${item.iconBg} ${item.id === 'dev' ? 'text-blue-700 border-blue-200' : 'text-white border-white/10'}`}>
+              <div className={`w-12 h-12 rounded-lg flex items-center justify-center mb-4 ${item.iconBg} ${item.id === 'dev' ? 'text-slate-900 border-slate-900/20' : 'text-white border-white/10'}`}>
                 <item.icon className="h-6 w-6" />
               </div>
               <h3 className={`text-xl font-bold mb-3 font-serif drop-shadow-md ${item.id === 'dev' ? 'text-slate-900' : 'text-white'}`}>{item.title}</h3>
