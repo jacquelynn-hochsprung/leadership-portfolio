@@ -18,7 +18,7 @@ const frameworks = [
     title: 'Design',
     icon: Lightbulb,
     color: 'text-white',
-    bg: 'bg-gradient-to-br from-purple-600 to-fuchsia-600 border-fuchsia-400/50 hover:from-purple-700 hover:to-fuchsia-700',
+    bg: 'bg-gradient-to-br from-purple-700 via-fuchsia-600 to-pink-500 border-fuchsia-400/50 hover:from-purple-800 hover:via-fuchsia-700 hover:to-pink-600',
     iconBg: 'bg-white/20',
     description: 'Human-centered innovation championing user-centered design thinking. Prioritizing real-world challenges to achieve 70+ NPS scores and 92% adoption rates.'
   },
@@ -36,7 +36,7 @@ const frameworks = [
     title: 'Development',
     icon: GitBranch,
     color: 'text-slate-900',
-    bg: 'bg-[#dbeafe] border-blue-200 hover:bg-[#bfdbfe]',
+    bg: 'bg-[#dbeafe] border-blue-300 shadow-lg shadow-blue-900/20 hover:bg-[#bfdbfe] hover:shadow-blue-900/30',
     iconBg: 'bg-white/20',
     description: 'Cross-functional orchestration bringing engineering, design, and business teams together. Balancing empathy with precision across diverse ecosystems.'
   }
@@ -125,7 +125,7 @@ export default function CommunitySection() {
                       className="p-4 rounded-lg bg-slate-900 border border-slate-800 cursor-default shadow-sm hover:shadow-md hover:border-slate-700"
                     >
                       <h4 className="text-lg font-bold font-serif text-white mb-2 flex items-center gap-2">
-                        <GitBranch className="h-5 w-5 text-blue-300" /> Development (Feasibility)
+                        <GitBranch className="h-5 w-5 text-blue-700" /> Development (Feasibility)
                       </h4>
                       <p className="text-slate-300 text-sm leading-relaxed">
                         Grounds ideas in technical reality. It ensures that solutions are scalable, secure, and maintainable within the enterprise ecosystem.
@@ -164,11 +164,11 @@ export default function CommunitySection() {
               className={`p-6 rounded-xl border transition-all cursor-pointer shadow-lg backdrop-blur-md ${item.bg}`}
               onClick={() => setActiveTab(idx)}
             >
-              <div className={`w-12 h-12 rounded-lg flex items-center justify-center mb-4 ${item.iconBg} text-white border border-white/10`}>
+              <div className={`w-12 h-12 rounded-lg flex items-center justify-center mb-4 ${item.iconBg} ${item.id === 'dev' ? 'text-blue-700 border-blue-200' : 'text-white border-white/10'}`}>
                 <item.icon className="h-6 w-6" />
               </div>
-              <h3 className="text-xl font-bold mb-3 text-white font-serif drop-shadow-md">{item.title}</h3>
-              <p className="text-white/90 text-sm leading-relaxed font-medium">
+              <h3 className={`text-xl font-bold mb-3 font-serif drop-shadow-md ${item.id === 'dev' ? 'text-slate-900' : 'text-white'}`}>{item.title}</h3>
+              <p className={`text-sm leading-relaxed font-medium ${item.id === 'dev' ? 'text-slate-700' : 'text-white/90'}`}>
                 {item.description}
               </p>
             </motion.div>
