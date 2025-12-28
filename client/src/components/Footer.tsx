@@ -1,8 +1,12 @@
-import { Linkedin, Mail, Phone } from 'lucide-react';
+import { Linkedin, Mail, Phone, ArrowUp } from 'lucide-react';
 
 export default function Footer() {
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   return (
-    <footer className="bg-[#0F172A] text-slate-400 py-16 border-t border-white/10">
+    <footer className="bg-[#0F172A] text-slate-400 py-16 border-t border-white/10 relative">
       <div className="container">
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           
@@ -25,13 +29,21 @@ export default function Footer() {
             <h4 className="text-white font-semibold font-serif mb-4">Portfolio Network</h4>
             <ul className="space-y-3 text-sm">
               <li>
-                <a href="https://jacquelynnhochsprungprofile.manus.space" className="hover:text-teal-400 transition-colors flex items-center gap-2">
-                  <span>🏠</span> Hub Site
+                <a href="https://jacquelynnhochsprungprofile.manus.space" className="group flex items-center gap-2 hover:text-teal-400 transition-colors">
+                  <span>🏠</span> 
+                  <span className="relative">
+                    Hub Site
+                    <span className="absolute left-0 bottom-0 w-0 h-[1px] bg-teal-400 transition-all duration-300 group-hover:w-full"></span>
+                  </span>
                 </a>
               </li>
               <li>
-                <a href="https://workportfoliojhochsprung.manus.space" className="hover:text-teal-400 transition-colors flex items-center gap-2">
-                  <span>💼</span> Technical Portfolio
+                <a href="https://workportfoliojhochsprung.manus.space" className="group flex items-center gap-2 hover:text-teal-400 transition-colors">
+                  <span>💼</span>
+                  <span className="relative">
+                    Technical Portfolio
+                    <span className="absolute left-0 bottom-0 w-0 h-[1px] bg-teal-400 transition-all duration-300 group-hover:w-full"></span>
+                  </span>
                 </a>
               </li>
               <li>
@@ -46,13 +58,19 @@ export default function Footer() {
             <h4 className="text-white font-semibold font-serif mb-4">Contact</h4>
             <ul className="space-y-3 text-sm">
               <li>
-                <a href="mailto:jfm1124@gmail.com" className="hover:text-white transition-colors">
-                  jfm1124@gmail.com
+                <a href="mailto:jfm1124@gmail.com" className="group inline-block hover:text-white transition-colors">
+                  <span className="relative">
+                    jfm1124@gmail.com
+                    <span className="absolute left-0 bottom-0 w-0 h-[1px] bg-white transition-all duration-300 group-hover:w-full"></span>
+                  </span>
                 </a>
               </li>
               <li>
-                <a href="tel:+19524840945" className="hover:text-white transition-colors">
-                  (952) 484-0945
+                <a href="tel:+19524840945" className="group inline-block hover:text-white transition-colors">
+                  <span className="relative">
+                    (952) 484-0945
+                    <span className="absolute left-0 bottom-0 w-0 h-[1px] bg-white transition-all duration-300 group-hover:w-full"></span>
+                  </span>
                 </a>
               </li>
               <li>
@@ -63,8 +81,16 @@ export default function Footer() {
 
         </div>
 
-        <div className="pt-8 border-t border-white/5 text-center text-sm text-slate-600">
+        <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-600">
           <p>&copy; 2025 Jacquelynn Hochsprung. All rights reserved.</p>
+          
+          <button 
+            onClick={scrollToTop}
+            className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white transition-all group"
+          >
+            <span>Back to Top</span>
+            <ArrowUp className="h-4 w-4 transition-transform group-hover:-translate-y-1" />
+          </button>
         </div>
       </div>
     </footer>
