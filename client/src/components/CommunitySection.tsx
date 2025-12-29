@@ -88,9 +88,11 @@ export default function CommunitySection() {
               ))}
             </div>
 
-            <div className="mt-6 p-6 rounded-xl bg-white/80 backdrop-blur-md border border-white/40 shadow-xl">
+            <div className="mt-6 p-6 rounded-xl bg-white/95 backdrop-blur-md border border-white/40 shadow-xl">
               <div className="mb-6">
-                <h3 className="text-2xl font-serif mb-2 text-foreground">The Three-Legged Stool Model</h3>
+                <h3 className="text-3xl font-bold font-serif mb-2 text-transparent bg-clip-text bg-gradient-to-r from-purple-700 via-blue-600 to-teal-500 drop-shadow-sm">
+                  The 3-Legged Stool Framework
+                </h3>
                 <p className="text-muted-foreground text-base">
                   A holistic framework for sustainable digital product innovation.
                 </p>
