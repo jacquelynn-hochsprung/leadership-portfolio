@@ -198,10 +198,12 @@ export default function CommunitySection() {
                 <Download className="mr-2 h-4 w-4" />
                 Interview Guide
               </Button>
-              <Button className="bg-[#e3cee8] hover:bg-[#d6bcdb] text-[#080808] border-none">
-                <Download className="mr-2 h-4 w-4" />
-                Implementation Plan
-              </Button>
+              <a href="/Digital_Product_Innovation_CoP_Implementation_Guide.pdf" download="Digital_Product_Innovation_CoP_Implementation_Guide.pdf">
+                <Button className="bg-[#e3cee8] hover:bg-[#d6bcdb] text-[#080808] border-none">
+                  <Download className="mr-2 h-4 w-4" />
+                  Implementation Plan
+                </Button>
+              </a>
             </div>
           </div>
         </div>
