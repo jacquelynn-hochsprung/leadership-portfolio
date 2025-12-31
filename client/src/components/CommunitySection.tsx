@@ -194,10 +194,12 @@ export default function CommunitySection() {
               </p>
             </div>
             <div className="flex flex-wrap gap-4">
-              <Button variant="outline" className="bg-transparent border-white/40 text-white hover:bg-white/10 hover:text-white hover:border-white">
-                <Download className="mr-2 h-4 w-4" />
-                Interview Guide
-              </Button>
+              <a href="/Jacquelynn_Hochsprung_Resume.pdf" download="Jacquelynn_Hochsprung_Resume.pdf">
+                <Button variant="outline" className="bg-transparent border-white/40 text-white hover:bg-white/10 hover:text-white hover:border-white">
+                  <Download className="mr-2 h-4 w-4" />
+                  Download Resume
+                </Button>
+              </a>
               <a href="/Digital_Product_Innovation_CoP_Implementation_Guide.pdf" download="Digital_Product_Innovation_CoP_Implementation_Guide.pdf">
                 <Button className="bg-[#e3cee8] hover:bg-[#d6bcdb] text-[#080808] border-none">
                   <Download className="mr-2 h-4 w-4" />

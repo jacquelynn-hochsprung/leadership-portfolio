@@ -51,6 +51,15 @@ export default function Footer() {
                   <span>👥</span> Leadership Portfolio (Current)
                 </span>
               </li>
+              <li className="pt-2 mt-2 border-t border-white/10">
+                <a href="/Jacquelynn_Hochsprung_Resume.pdf" download="Jacquelynn_Hochsprung_Resume.pdf" className="group flex items-center gap-2 text-teal-400 hover:text-teal-300 transition-colors">
+                  <span>📄</span>
+                  <span className="relative font-medium">
+                    Download Resume
+                    <span className="absolute left-0 bottom-0 w-0 h-[1px] bg-teal-300 transition-all duration-300 group-hover:w-full"></span>
+                  </span>
+                </a>
+              </li>
             </ul>
           </div>
 
