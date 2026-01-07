@@ -94,8 +94,8 @@ export default function TestimonialsSection() {
               >
                 <Card className="border-none shadow-2xl bg-white/95 backdrop-blur-sm overflow-hidden relative">
                   <div className="absolute top-0 left-0 w-2 h-full bg-primary" />
-                  <CardContent className="p-6 md:p-12">
-                    <div className="flex flex-col md:grid md:grid-cols-[1fr_2fr] gap-8 md:gap-12 items-center">
+                  <CardContent className="p-6 md:p-10">
+                    <div className="flex flex-col md:grid md:grid-cols-[1fr_2fr] gap-6 md:gap-10 items-center">
                       
                       {/* Left: Profile Info */}
                       <div className="text-center md:text-left space-y-4 w-full">
@@ -118,7 +118,7 @@ export default function TestimonialsSection() {
 
                       {/* Right: Quote */}
                       <div className="relative w-full">
-                        <div className="text-lg md:text-2xl lg:text-3xl leading-relaxed font-medium text-foreground/90 italic text-center md:text-left font-serif">
+                        <div className="text-lg md:text-xl lg:text-2xl leading-relaxed font-medium text-foreground/90 italic text-center md:text-left font-serif">
                           "{testimonials[currentIndex].quote}"
                         </div>
                         <div className="flex gap-1 mt-6 justify-center md:justify-start">
